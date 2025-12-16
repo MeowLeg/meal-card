@@ -1,0 +1,44 @@
+port = 4008
+db_path = "./mealCard.db"
+if_check_account = true
+pay_on_sub_order = true
+
+# test urls
+# partner_id = "cmjtxssc"
+# partner_secret = "cmjtxssc123"
+# access_token_svr_url = "http://newapi.zhihuishitang.net/gateway/openApi/accessToken/get"
+# user_info_svr_url = "https://test-sync-api.zhihuishitang.net/sync/openApi/user/V2/getDetail"
+# pay_price_svr_url = "http://newapi.zhihuishitang.net/gateway/openApi/order/V2/pay/userPricePay"
+# refund_svr_url = "http://newapi.zhihuishitang.net/gateway/openApi/order/V2/pay/refundOrder"
+# order_info_mall_svr_url = "http://110.42.254.96:8090/zwallet/thirdApi/orderInfo?orderId="
+# notify_mall_svr_url = "http://110.42.254.96:8090/zwallet/app/order/mealNotify"
+# notify_key = "impARTxrQcfwmRijpDNCw6hPxaWCddKEpYxjaKXDhCaTCXJ6"
+
+# prod urls
+# partner_id = "zjzscmjt02"
+# partner_secret = "zjzscmjt123"
+access_token_svr_url = "https://sc-api.zhihuishitang.net/gateway/openApi/accessToken/get"
+user_info_svr_url = "https://sc-api-sync.zhihuishitang.net/sync/openApi/user/V2/getDetail"
+pay_price_svr_url = "https://sc-api.zhihuishitang.net/gateway/openApi/order/V2/pay/userPricePay"
+refund_svr_url = "https://sc-api.zhihuishitang.net/gateway/openApi/order/V2/pay/refundOrder"
+order_info_mall_svr_url = "http://wallet.wifizs.cn/api/zwallet/thirdApi/orderInfo?orderId="
+notify_mall_svr_url = "http://wallet.wifizs.cn/api//zwallet/app/order/mealNotify"
+notify_key = "BQJBzn6zs3DK86NzE5A5WkR6kdFXdjrbWpdMKMJszXR3nE5f"
+
+[news_center]
+hall_id = "28134"
+cashier_id = "76232"
+partner_id = "zjzscmjt02"
+partner_secret = "zjzscmjt123"
+# partner_id = "cmjtxssc"
+# partner_secret = "cmjtxssc123"
+
+[puzhu_mc]
+# hall_id = "3426"
+# cashier_id = "1332"
+# partner_id = "pzxssccs"
+# partner_secret = "pzxssccs"
+hall_id = "36169"
+cashier_id = "100750"
+partner_id = "zjpzgwhst"
+partner_secret = "zjpzgwhst123"

@@ -1,0 +1,136 @@
+{
+	"info": {
+		"_postman_id": "b12277bf-e870-4072-bdbb-bb1393072e8b",
+		"name": "饭卡对接APP",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "4658627"
+	},
+	"item": [
+		{
+			"name": "获取用户信息",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://zsgdlive001.wifizs.cn/rust/mealCard/getUserInfo?mobile=18852648565",
+					"protocol": "https",
+					"host": [
+						"zsgdlive001",
+						"wifizs",
+						"cn"
+					],
+					"path": [
+						"rust",
+						"mealCard",
+						"getUserInfo"
+					],
+					"query": [
+						{
+							"key": "mobile",
+							"value": "18852648565"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "获取accesstoken",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://zsgdlive001.wifizs.cn/rust/mealCard/getAccessToken",
+					"protocol": "https",
+					"host": [
+						"zsgdlive001",
+						"wifizs",
+						"cn"
+					],
+					"path": [
+						"rust",
+						"mealCard",
+						"getAccessToken"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "支付金额",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://zsgdlive001.wifizs.cn/rust/mealCard/payPrice?accountId=65408606d63fea6bcfa318dc&username=金浩&mobile=18852648565&price=0.03",
+					"protocol": "https",
+					"host": [
+						"zsgdlive001",
+						"wifizs",
+						"cn"
+					],
+					"path": [
+						"rust",
+						"mealCard",
+						"payPrice"
+					],
+					"query": [
+						{
+							"key": "accountId",
+							"value": "65408606d63fea6bcfa318dc"
+						},
+						{
+							"key": "username",
+							"value": "金浩"
+						},
+						{
+							"key": "mobile",
+							"value": "18852648565"
+						},
+						{
+							"key": "price",
+							"value": "0.03"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "退款",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://zsgdlive001.wifizs.cn/rust/mealCard/refundOrder?orderNo=G240319174237428132025088&accountId=65408606d63fea6bcfa318dc&mobile=18852648565",
+					"protocol": "https",
+					"host": [
+						"zsgdlive001",
+						"wifizs",
+						"cn"
+					],
+					"path": [
+						"rust",
+						"mealCard",
+						"refundOrder"
+					],
+					"query": [
+						{
+							"key": "orderNo",
+							"value": "G240319174237428132025088"
+						},
+						{
+							"key": "accountId",
+							"value": "65408606d63fea6bcfa318dc"
+						},
+						{
+							"key": "mobile",
+							"value": "18852648565"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
